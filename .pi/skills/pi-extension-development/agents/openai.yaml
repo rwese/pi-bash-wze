@@ -1,0 +1,10 @@
+interface:
+  display_name: "pi Extension Development"
+  short_description: "Create and package pi coding agent extensions"
+  default_prompt: "Use the pi-extension-development skill to create a new extension for pi."
+
+dependencies:
+  tools: []
+
+policy:
+  allow_implicit_invocation: true

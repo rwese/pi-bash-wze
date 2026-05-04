@@ -1,0 +1,38 @@
+{
+  "name": "@wese/pi-bash-default-timeout",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sets a default timeout of 300 seconds for bash tool calls",
+  "keywords": [
+    "pi-package",
+    "pi-extension"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rwese/pi-bash-wze"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "tsc --noEmit",
+    "lint": "eslint extensions/",
+    "format": "prettier --write extensions/"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@sinclair/typebox": "*"
+  },
+  "devDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^4.0.0",
+    "eslint": "^9.0.0"
+  }
+}

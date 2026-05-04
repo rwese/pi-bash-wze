@@ -1,0 +1,4 @@
+version = 1
+source = "https://github.com/rwese/agents-grimoire.git"
+commit = "c8f0b6557d0e8ecf27e4768715860d1919dc08e2"
+installed_at = 2026-05-04T22:32:46.875158+02:00
